@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Generated data & outputs
+data/*.csv
+artifacts/*
+!artifacts/.gitkeep
+
+# Course checklist (not part of the project)
+SUBMISSION_CHECKLIST.md
